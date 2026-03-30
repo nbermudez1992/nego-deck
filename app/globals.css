@@ -12,15 +12,47 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Rainbow left accent */
+.rainbow-border {
+  position: fixed;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 6px;
+  background: linear-gradient(
+    to bottom,
+    #ff0000,
+    #ff4500,
+    #ff8c00,
+    #ffd700,
+    #32cd32,
+    #00bfff,
+    #4169e1,
+    #8a2be2,
+    #ff69b4
+  );
+  z-index: 50;
+}
+
+/* Tab styles */
+.tab-active {
+  color: #1d4ed8;
+  border-bottom: 2px solid #1d4ed8;
+  font-weight: 600;
+}
+
+.tab-inactive {
+  color: #6b7280;
+  border-bottom: 2px solid transparent;
+}
+
+.tab-inactive:hover {
+  color: #374151;
+  border-bottom-color: #d1d5db;
 }
