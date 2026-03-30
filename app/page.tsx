@@ -14,7 +14,7 @@ import TheSolution from "@/components/tabs/TheSolution";
 import CompetitiveLandscape from "@/components/tabs/CompetitiveLandscape";
 import FeatureComparison from "@/components/tabs/FeatureComparison";
 
-// Toggle this to show/hide the original strategy tabs
+// Set to true to also show the original strategy report tabs
 const SHOW_LEGACY_TABS = false;
 
 const newTabs = [
